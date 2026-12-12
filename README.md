@@ -334,6 +334,7 @@ Spring Boot
 React  
 Vite  
 Google Gemini  
+Google ADK
 
 ---
 
